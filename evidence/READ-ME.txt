@@ -1,0 +1,17 @@
+CORNER ARENA 3.1.1  •  Quality checks
+
+Run npm ci, npm test and npm run build with Node 24. The prebuilt copy requires only the browser and Python launcher. tests.txt contains the 29 passing checks for the production source. The screenshots are from local Chromium on Linux with software WebGL. The camera panel is masked. Only local browser requests were allowed.
+
+Tracking and response
+• At 1100 × 660, simulated landmarks with identical seeded stationary noise were sent through the original and updated calibration pages. Over 65 samples the 2D spread around the mean fell from 7.27 to 0.99 CSS pixels for the pointer and 1.87 to 0.17 pixels on the 480 × 360 wrist canvas. The first large deliberate change moved the overlay immediately. One pointer step crossed the 50% mark after 63 ms on v3 and 50 ms on v3.1. These two observations depend on browser scheduling. They exclude camera acquisition and inference.
+• Two missing wrist frames and a single large position spike did not switch the pointer to the other hand. The first valid sample after wrist loss cannot activate a gesture. A longer loss freezes play and pauses the session.
+• A prerecorded movement clip through Chromium's video device produced 94 pose results during one run. Median capture-to-result processing time was 67 ms, compared with 68.5 ms across 104 results on v3. The local hand worker separately returned 21 landmarks in all 14 test frames from a hand sample. Running both workers on a busy machine may reduce throughput. No physical-camera latency measurement was made.
+• Tests in stability.mjs include a separate 20 Hz horizontal jitter check, confidence loss, swapped wrists, mirrored hand poses, angle, spin and red ellipse rejection. Numbers for that different input are in tests.txt.
+
+Game checks
+• Synthetic pose and palm worker output drove the browser without mouse or keyboard. The flow included changing languages, calibrating, choosing a kit, playing each sport, pausing and moving to a fresh visitor. The ring, hit and bot images show a player cross and the rival scoring. The two characters use independent instances of the same licensed athlete.
+• Version 3.1.1 changes the darts release gesture. The dart tests cover noise, a single spike, lost tracking, holding still, backward-only movement, release during a forward extension, holding the follow-through, rearming, different speeds and angles, and a seated 2D dip and flick. The other games retain the v3.1 verification evidence.
+• The table tennis camera stays first person. Bare-hand and red face images show rotation and depth changes. A separate test gave the estimator synthetic red ellipse pixels. Turning the face edge-on prevented tracking and restoring the face allowed play to resume. A real paddle can give different results.
+• A simulated flat return accelerated from 4.02 to 7.22 m/s when forward swing speed rose from 0 to 2 virtual m/s. Tests cover spin, smash, net, out, second bounce, missed returns, service changes, win conditions and anatomical reach. Maximum hand-to-target separation in nine nominal contact poses was 12 mm in game coordinates.
+
+The booth camera, real users, physical paddle, performance under booth lighting and native Windows/macOS launchers remain unverified. Use Test camera before admitting visitors. No actual visitor images or test videos are bundled.

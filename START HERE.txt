@@ -1,0 +1,35 @@
+CORNER ARENA   /   Offline installation
+
+Extract the entire ZIP first. Double-click ONE file for your computer.
+  Mac       Install Mac.command
+  Windows   Install Windows.cmd
+
+Both open the same self-contained installer, Install CORNER Arena.pyz.
+Python 3.8+ and Chrome or Edge with WebGL are required. No npm, downloads
+or administrator access are needed once those are available.
+
+If double-clicking doesn't work, open a terminal in the extracted folder.
+  Mac       python3 "Install CORNER Arena.pyz"
+  Windows   py -3 "Install CORNER Arena.pyz"
+
+The installer verifies the game files and creates CORNER Arena in your
+home folder. It reuses a matching copy or creates a numbered folder to
+avoid overwriting different files. The browser opens automatically.
+Allow camera access. Keep the terminal open while playing. If necessary,
+copy the printed local address into Chrome or Edge.
+Close the tab and press Ctrl+C in the terminal to stop.
+
+Run the installer again to play, or open macOS.command or Windows.cmd
+in the installed folder. To uninstall, remove that folder. Saved scores
+stay in the browser until cleared in Booth stats or the browser.
+For portable play without installation, use the original launchers in
+the extracted folder. See README.txt for controls and TAG.md for printing.
+
+วิธีติดตั้ง
+แตกไฟล์ ZIP ทั้งหมดก่อน ใช้ Python 3.8 ขึ้นไป และ Chrome หรือ Edge ที่รองรับ WebGL
+Mac เปิด Install Mac.command ส่วน Windows เปิด Install Windows.cmd
+ตัวติดตั้งจะสร้างโฟลเดอร์ CORNER Arena ในโฟลเดอร์ผู้ใช้และเปิดเกมให้เอง
+อนุญาตให้ใช้กล้อง เปิดหน้าต่างคำสั่งค้างไว้ขณะเล่น ไม่ต้องใช้อินเทอร์เน็ต
+เมื่อเล่นเสร็จให้ปิดแท็บและกด Ctrl+C ในหน้าต่างคำสั่ง
+ครั้งต่อไปเปิดตัวติดตั้งเดิมได้ หรือเปิด macOS.command หรือ Windows.cmd ในโฟลเดอร์ที่ติดตั้ง
+ดูวิธีเล่นใน README.txt และวิธีพิมพ์ป้ายใน TAG.md

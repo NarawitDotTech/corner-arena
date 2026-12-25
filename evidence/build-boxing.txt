@@ -1,0 +1,40 @@
+
+> corner-arena@3.2.0 build
+> tsc && vite build
+
+vite v6.4.3 building for production...
+transforming...
+✓ 52 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                      0.56 kB │ gzip:   0.37 kB
+dist/assets/barlow-condensed-vietnamese-800-italic-EHN78cXi.woff     5.43 kB
+dist/assets/kanit-vietnamese-400-normal-DgGp_vOO.woff                5.66 kB
+dist/assets/kanit-vietnamese-600-normal-D3iNKKaS.woff                5.67 kB
+dist/assets/barlow-condensed-vietnamese-800-italic-DzgU8fzm.woff2    7.04 kB
+dist/assets/kanit-thai-400-normal-Hyy0rknX.woff                      8.81 kB
+dist/assets/kanit-thai-600-normal-BXxKBrx-.woff                      8.86 kB
+dist/assets/kanit-vietnamese-600-normal-Dp67bckq.woff2              10.57 kB
+dist/assets/kanit-vietnamese-400-normal-Df4w_CRj.woff2              10.64 kB
+dist/assets/barlow-condensed-latin-ext-800-italic-C5QLlKar.woff     11.51 kB
+dist/assets/kanit-latin-ext-600-normal-J3-157pJ.woff                13.09 kB
+dist/assets/kanit-latin-ext-400-normal-DeIk6MGO.woff                13.13 kB
+dist/assets/kanit-thai-400-normal-C27eAtU1.woff2                    13.26 kB
+dist/assets/kanit-thai-600-normal-B951hBRC.woff2                    13.57 kB
+dist/assets/kanit-latin-400-normal-DXKHzkjg.woff                    13.82 kB
+dist/assets/kanit-latin-600-normal-CIEGx2Qc.woff                    13.84 kB
+dist/assets/barlow-condensed-latin-ext-800-italic-Bzpinv7F.woff2    14.03 kB
+dist/assets/kanit-latin-400-normal-C1Jk-JCr.woff2                   19.39 kB
+dist/assets/barlow-condensed-latin-800-italic-CIcWFzQg.woff         19.44 kB
+dist/assets/kanit-latin-600-normal-9AyOuid0.woff2                   19.57 kB
+dist/assets/kanit-latin-ext-600-normal-BUx36WLA.woff2               19.64 kB
+dist/assets/kanit-latin-ext-400-normal-Bm4OOh_o.woff2               19.76 kB
+dist/assets/barlow-condensed-latin-800-italic-BaEn-VSx.woff2        22.82 kB
+dist/assets/index-CXbSEsUm.css                                      11.56 kB │ gzip:   3.31 kB
+dist/assets/index-Ip0REtp7.js                                      880.35 kB │ gzip: 247.86 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 938ms

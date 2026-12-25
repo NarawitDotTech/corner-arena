@@ -1,0 +1,33 @@
+English CORNER English ไทย Tracking 99% · 43 fps 01 / CAMERA CHECK CALIBRATION  Sit or stand facing the camera. Frame your head to your waist. Keep elbows and hands visible.  Raise one hand. Rest the other. Hold the pointer on a button for 1 second. Playing hand Seated or standing Left Right Both hands Nick
+dwell calibrate
+ready CORNER English ไทย Tracking 99% · 30 fps CAMERA CHECK PASSED READY  Both hands • Comfortable reach saved for this player.  Continue Recalibrate
+dwell continue
+select CORNER Tracking 99% 02 / SELECT CHARACTER BLAZE ◆ Blaze ◆ Gale ◆ Volt ↶ Turn left Turn right ↷ Select character  Move the pointer with one hand and hold to select.
+dwell choose
+sports CORNER Tracking 99% 03 / SINGLE PLAYER CHOOSE SPORT 01 Boxing → 02 Darts → 03 Table tennis → Change character
+dwell sport:2
+dwell red
+red-options CORNER Tracking 99% TABLE TENNIS Show the red face and wrist. Tilt gently. A single camera can misread tilt direction. Left Right Difficulty Easy Medium Hard Gentle Short reach First to 5 Red paddle • Beta  Lower your hands for one second to pause.  Back Start match
+dwell start
+table Face estimate 99% You 0 TABLE TENNIS Rival 0 First to 5 Right hand FOLLOW THE BALL Lower your hands to pause
+swing Face estimate 91% You 0 TABLE TENNIS Rival 0 First to 5 Right hand SLIDE LEFT Lower your hands to pause
+rally Face estimate 99% You 0 TABLE TENNIS Rival 1 First to 5 Right hand RIVAL SERVES Lower your hands to pause
+rival Face estimate 99% You 0 TABLE TENNIS Rival 1 First to 5 Right hand FOLLOW THE BALL Lower your hands to pause
+Show the red paddle face
+0%
+You
+0
+TABLE TENNIS
+Rival
+1
+First to 5
+Right hand
+TRACKING LOST
+Lower your hands to pause
+recovered Face estimate 99% You 0 TABLE TENNIS Rival 2 First to 5 Right hand RIVAL POINT Lower your hands to pause
+pause CORNER Tracking 99% PAUSED  Raise one hand. Hold over Resume to reset your guard.  Resume Restart End match Next player
+dwell end
+result CORNER Tracking 99% BLAZE • TABLE TENNIS 0 – 2 Accuracy 0% Movement ≈ 0.7 s Next player Play again Change sport Save anonymously on this device
+dwell next
+new CORNER English ไทย Tracking 99% · 31 fps 01 / CAMERA CHECK CALIBRATION  Sit or stand facing the camera. Frame your head to your waist. Keep elbows and hands visible.  Raise one hand. Rest the other. Hold the pointer on a button for 1 second. Playing hand Seated or standing Left Right Both hands Nick
+Workers, blocked external requests, JS errors [459, 29] [] []

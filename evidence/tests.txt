@@ -1,0 +1,54 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> corner-arena@3.1.1 test
+> node --experimental-transform-types --test tests/*.mjs
+
+(node:52) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ skinned rival reaches the paddle at ball contact in all kits (169.994262ms)
+ℹ Maximum separation in nine nominal contact poses 12 mm
+(node:53) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ stationary, minor noise, a single depth spike, lost tracking and hover produce no darts (18.547115ms)
+✔ forward motion alone releases one dart before any retraction. Pitch, yaw, roll and hand speed affect flight (8.880112ms)
+✔ backward-only movement, then resting behind the aim plane, produces no throw (5.309343ms)
+✔ optional backswing followed by one gentle forward extension releases before return (1.216031ms)
+✔ 2D seated mode uses a brief upward stroke with depth held constant (0.942726ms)
+(node:54) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ landmark-only setup, language, character, all matches, pause, fresh player (63.635949ms)
+✔ opponent scores, blocks, and moves (0.746385ms)
+✔ missing tracking freezes play and pauses, ambiguous scene ignored (0.15489ms)
+✔ dart multiplier rings (0.125176ms)
+(node:55) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ A serve behind either baseline bounces once on each side before contact (8.277108ms)
+✔ Easy misses are final. The next serve starts after the point break (6.571273ms)
+✔ Net, wrong half, long, wide, missed by bot and double bounce all award exactly one point (0.962896ms)
+✔ Faster forward drives leave faster, land deeper and stay bounded (7.023733ms)
+✔ Control depth changes paddle plane and actual impact velocity (1.104646ms)
+✔ Brush and wrist attitude change spin, angle, flight and post-bounce response (5.918866ms)
+✔ The bot moves to the actual shot. Full swing coincides with legal contact (3.509919ms)
+✔ 5-point booth match, 11-point deuce, and untimed practice (0.210081ms)
+✔ Session ends on the winning point instead of the number of attempts (0.602322ms)
+✔ A descending drive on a high ball smashes only at contact and clears the net with a legal bounce (0.376267ms)
+✔ A smash needs the right speed, face angle and height, and can fail (0.194689ms)
+(node:61) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ steady wrist: mirrored preview and controls filter the same signed displacement (20.254097ms)
+ℹ Horizontal RMS spread, px (old / new): pointer 5.85 / 1.37, overlay 1.46 / 0.22
+✔ calibration, immediate punch, tracking dropout and fresh guard before rearming (2.531178ms)
+✔ one-frame swapped hand IDs, confidence loss and replayed timestamps cannot advance dwell (0.957458ms)
+✔ neutral grip and mirrored three-axis rotation on either hand, no reversed-normal jump (6.554048ms)
+✔ match the selected wrist by distance when detection order changes, reject ambiguity (0.627159ms)
+✔ marker-free red rubber: pitch, yaw, handle roll, size depth, occlusion and edge rejection (30.385182ms)
+✔ same forward stroke, different palm landmark rotations produce opposite spin and curve (1.056635ms)
+✔ red rectangular background patch near a wrist is excluded (1.765655ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 417.679703

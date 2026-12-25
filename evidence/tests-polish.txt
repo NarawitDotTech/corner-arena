@@ -1,0 +1,92 @@
+
+> corner-arena@3.2.0 test
+> node --import ./register.mjs --test tests/*.mjs
+
+✔ skinned rival reaches the paddle at ball contact in all kits (52.204875ms)
+ℹ Maximum separation in nine nominal contact poses 12 mm
+✔ licensed walk clip moves the rig and guard restores the hips (86.319833ms)
+✔ two-hand boxing, guard independently and throw opposite punches before the first returns (13.277792ms)
+✔ either visible arm remains usable without a phantom action on recovery (1.498042ms)
+✔ one-hand play blocks with either side, lift alone never scores as a punch (1.337875ms)
+✔ left guard blocks incoming punch during right cross, no protection from the striking arm (0.219833ms)
+✔ gradual extension through the rearm threshold counts once per hand (0.574959ms)
+✔ both gloves start on the input sample and score on separate overlapping timelines (0.510875ms)
+ℹ 20 Hz, first confirmed punch to contact 50 ms of simulation time
+ℹ 30 Hz, first confirmed punch to contact 67 ms of simulation time
+ℹ 60 Hz, first confirmed punch to contact 50 ms of simulation time
+ℹ 120 Hz, first confirmed punch to contact 50 ms of simulation time
+✔ blocking opens one counter bonus, then the combo expires (0.322917ms)
+✔ partial movement moves the glove on the first frame without scoring (0.278708ms)
+✔ Relative sweep clips depth and radius together, including parallel edges (0.9325ms)
+✔ Rapid paddle crossing between camera frames strikes once after bounce only (1.969125ms)
+✔ Easy cue previews a playable intercept and leaves the ball unchanged (14.313583ms)
+✔ A controlled wide angle beats Easy without a forced opponent miss (1.066125ms)
+✔ Net height is checked at crossing even on a descending smash (0.126833ms)
+✔ Low, offset camera and compact palm center range, horizontal reversal false (9.04325ms)
+✔ Low, offset camera and compact palm center range, horizontal reversal true (0.61075ms)
+✔ four five-second timers accept constant movement, low hands and tiny ranges (0.955417ms)
+✔ identical positions never force a retry or invalid pointer values (1.204459ms)
+✔ timer saves last visible sample even when hand leaves frame, never reuses a previous corner (0.465667ms)
+✔ Physical paddle has 30 s to acquire, reaches play with face motion and no wrist depth, and freezes on loss (2.256666ms)
+✔ score storage requires explicit consent, omits identity, and next player resets controls (0.920041ms)
+✔ seated mode accepts a short upward motion from below the shoulders (0.438167ms)
+✔ stationary, minor noise, a single depth spike, lost tracking and hover produce no darts (4.377709ms)
+✔ forward motion alone releases one dart before any retraction. Pitch, yaw, roll and hand speed affect flight (2.796625ms)
+✔ backward-only movement, then resting behind the aim plane, produces no throw (0.726292ms)
+✔ optional backswing followed by one gentle forward extension releases before return (0.423292ms)
+✔ 2D seated mode uses a brief upward stroke with depth held constant (0.36675ms)
+✔ a single depth step to a stationary hold or tiny reversal never completes a release (2.450583ms)
+✔ landmark-only setup, language, character, all matches, pause, fresh player (124.344375ms)
+✔ opponent scores, blocks, and moves (1.090875ms)
+✔ missing tracking freezes play and pauses, ambiguous scene ignored (0.159583ms)
+✔ dart multiplier rings (0.087416ms)
+✔ open to fist changes the shape without moving the palm anchor (1.835416ms)
+✔ default darts freezes open aim, requires reopening and cancels on loss (2.271459ms)
+✔ palm filter reduces stationary jitter, follows fast motion, rejects a single teleport (0.433917ms)
+ℹ Synthetic horizontal RMS at 1280 px, input 4.50 filtered 0.72
+✔ wrist-free red rubber in low light, motion, partial cover, loss and reacquisition (149.183667ms)
+✔ AprilTag 16h5 ID 0 in mirrored camera frame at multiple scales and rolls (677.985041ms)
+✔ tag pixels through camera, stabilization, acquisition, return and play with hidden wrist and elbow (494.857792ms)
+✔ red pixels through camera, stabilization, acquisition, return and play with hidden wrist and elbow (152.623625ms)
+✔ Manual reach survives skipping sport setup 1 (4.14075ms)
+✔ Manual reach survives skipping sport setup 2 (1.162459ms)
+✔ Anonymous local save requires consent and retries after storage failure (2.225542ms)
+✔ Play skips both calibration screens, including resume, sport 0 (2.965209ms)
+✔ Play skips both calibration screens, including resume, sport 1 (0.904416ms)
+✔ Play skips both calibration screens, including resume, sport 2 (0.86275ms)
+✔ Quick Play waits for physical paddle without serving or silently using wrist (0.27925ms)
+✔ five seconds saves the current hand with no reach or return, sport 1 (1.208833ms)
+✔ five seconds saves the current hand with no reach or return, sport 2 (0.5105ms)
+✔ A serve behind either baseline bounces once on each side before contact (4.960875ms)
+✔ Easy misses are final. The next serve starts after the point break (1.140833ms)
+✔ Net, wrong half, long, wide, missed by bot and double bounce all award exactly one point (0.65625ms)
+✔ Faster forward drives leave faster, land deeper and stay bounded (0.961375ms)
+✔ Control depth changes paddle plane and actual impact velocity (0.271833ms)
+✔ Brush and wrist attitude change spin, angle, flight and post-bounce response (1.402291ms)
+✔ The bot moves to the actual shot. Full swing coincides with legal contact (0.799291ms)
+✔ 5-point booth match, 11-point deuce, and untimed practice (0.151375ms)
+✔ Session ends on the winning point instead of the number of attempts (0.434083ms)
+✔ A descending drive on a high ball smashes only at contact and clears the net with a legal bounce (0.452125ms)
+✔ A smash needs the right speed, face angle and height, and can fail (0.281792ms)
+✔ steady wrist: mirrored preview and controls filter the same signed displacement (8.409708ms)
+ℹ Horizontal RMS spread, px (old / new): pointer 5.85 / 1.37, overlay 1.46 / 0.22
+✔ calibration, immediate punch, tracking dropout and fresh guard before rearming (2.602292ms)
+✔ one-frame swapped hand IDs, confidence loss and replayed timestamps cannot advance dwell (0.66675ms)
+✔ neutral grip and mirrored three-axis rotation on either hand, no reversed-normal jump (2.988375ms)
+✔ match the selected wrist by distance when detection order changes, reject ambiguity (0.3915ms)
+✔ marker-free red rubber: pitch, yaw, handle roll, size depth, occlusion and edge rejection (31.494791ms)
+✔ same forward stroke, different palm landmark rotations produce opposite spin and curve (1.187375ms)
+✔ red rectangular background patch near a wrist is excluded (1.960875ms)
+✔ a continuous fast sweep remains responsive while an isolated jump is masked (0.467084ms)
+✔ long pauses invalidate the first new sample and clear velocity history (0.248875ms)
+✔ palm worker order preserves timestamps, palm center ignores fingertip motion and mirrors once (13.978167ms)
+✔ camera uses the actual paddle center for calibration with the elbow and wrist hidden (47.348333ms)
+✔ boxing follows supported extension and return immediately while rejecting small uncorrelated depth noise (0.324292ms)
+ℹ tests 73
+ℹ suites 0
+ℹ pass 73
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2347.759292

@@ -1,0 +1,56 @@
+Forward throw
+English CORNER English ไทย Tracking 99% · 22 fps 01 / CAMERA CHECK CALIBRATION  Sit or stand facing the camera. Frame your head to your waist. Keep elbows and hands visible.  Raise one hand. Rest the other. Hold the pointer on a button for 1 second. Playing hand Seated or standing Left Right Both hands Nick
+dwell calibrate
+ready CORNER English ไทย Tracking 99% · 26 fps CAMERA CHECK PASSED READY  Both hands • Comfortable reach saved for this player.  Continue Recalibrate
+dwell continue
+select CORNER Tracking 99% 02 / SELECT CHARACTER BLAZE ◆ Blaze ◆ Gale ◆ Volt ↶ Turn left Turn right ↷ Select character  Move the pointer with one hand and hold to select.
+dwell choose
+sports CORNER Tracking 99% 03 / SINGLE PLAYER CHOOSE SPORT 01 Boxing → 02 Darts → 03 Table tennis → Change character
+dwell sport:1
+dwell start
+aim Palm tracked 99% You 0 DARTS Attempts 0 0 / 12 Right hand THROW FORWARD Lower your hands to pause
+backward only Palm tracked
+99%
+You
+0
+DARTS
+Attempts
+0
+0 / 12
+Right hand
+THROW FORWARD
+Lower your hands to pause
+dart Palm tracked 99% You 6 DARTS Attempts 1 1 / 12 Right hand +6 Lower your hands to pause
+pause CORNER Tracking 99% PAUSED  Raise one hand. Hold over Resume to reset your guard.  Resume Restart End match Next player
+dwell end
+result CORNER Tracking 99% BLAZE • DARTS 6 POINTS Accuracy 100% Movement ≈ 0.4 s Next player Play again Change sport Save anonymously on this device
+2D fallback
+English CORNER English ไทย Tracking 99% · 19 fps 01 / CAMERA CHECK CALIBRATION  Sit or stand facing the camera. Frame your head to your waist. Keep elbows and hands visible.  Raise one hand. Rest the other. Hold the pointer on a button for 1 second. Playing hand Seated or standing Left Right Both hands Nick
+dwell calibrate
+ready CORNER English ไทย Tracking 99% · 40 fps CAMERA CHECK PASSED READY  Both hands • Comfortable reach saved for this player.  Continue Recalibrate
+dwell continue
+select CORNER Tracking 99% 02 / SELECT CHARACTER BLAZE ◆ Blaze ◆ Gale ◆ Volt ↶ Turn left Turn right ↷ Select character  Move the pointer with one hand and hold to select.
+dwell choose
+sports CORNER Tracking 99% 03 / SINGLE PLAYER CHOOSE SPORT 01 Boxing → 02 Darts → 03 Table tennis → Change character
+dwell sport:1
+dwell throwMode
+flat-options CORNER Tracking 99% DARTS Aim with an empty hand. Dip slightly, then flick up to throw. Left Right Difficulty Easy Medium Hard Gentle Short reach 12 attempts 2D • Flick up  Lower your hands for one second to pause.  Back Start match
+dwell start
+dip Palm tracked
+99%
+You
+0
+DARTS
+Attempts
+0
+0 / 12
+Right hand
+FLICK UP
+Lower your hands to pause
+flat-dart Palm tracked 99% You 6 DARTS Attempts 1 1 / 12 Right hand RETURN TO CENTER Lower your hands to pause
+pause CORNER Tracking 99% PAUSED  Raise one hand. Hold over Resume to reset your guard.  Resume Restart End match Next player
+dwell end
+result CORNER Tracking 99% BLAZE • DARTS 6 POINTS Accuracy 100% Movement ≈ 0.4 s Next player Play again Change sport Save anonymously on this device
+dwell next
+new CORNER English ไทย Tracking 99% · 29 fps 01 / CAMERA CHECK CALIBRATION  Sit or stand facing the camera. Frame your head to your waist. Keep elbows and hands visible.  Raise one hand. Rest the other. Hold the pointer on a button for 1 second. Playing hand Seated or standing Left Right Both hands Nick
+Workers, blocked external requests, JS errors [436, 155] [] []
